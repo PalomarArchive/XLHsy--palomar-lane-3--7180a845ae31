@@ -1,4 +1,4 @@
-name = "EulerBrickCuboid"
+name = "Erdos862LowerBound"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 

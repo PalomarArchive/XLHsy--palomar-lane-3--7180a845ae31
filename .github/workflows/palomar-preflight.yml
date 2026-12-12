@@ -1,22 +1,40 @@
-name: Palomar preflight
-
+name: Palomar full preflight
 on:
   push:
-    branches:
-      - main
-
+    branches: [palomar-20261212-batch]
 permissions:
   contents: read
-
 jobs:
-  verify:
+  check-erdos-1022:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
       pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
-      request_id: eulerbrick01
+      request_id: 92438df308c3
       mode: full
       execution_profile: palomar-standard-v1
       options: >-
-        {"project_path":"euler_brick","comparator_config_path":"euler_brick/comparator.json","authorization_relationship":"I have approval from a responsible author or maintainer"}
+        {"project_path":"erdos_1022","comparator_config_path":"erdos_1022/comparator.json","formalization_metadata_path":"erdos_1022/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-862:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: 4f85b12ad7db
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_862","comparator_config_path":"erdos_862/comparator.json","formalization_metadata_path":"erdos_862/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
+  check-erdos-805:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: 4525446c9571
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: >-
+        {"project_path":"erdos_805","comparator_config_path":"erdos_805/comparator.json","formalization_metadata_path":"erdos_805/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}
