@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "Erdos805AlonSudakov",
+  "name": "ErdosBundle1",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

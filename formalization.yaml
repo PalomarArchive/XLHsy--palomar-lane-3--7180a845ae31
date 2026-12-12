@@ -1,0 +1,278 @@
+version: v0.4
+project:
+  name: Eight Erdős results on extremal graphs, geometry and number theory
+  description: The eight results cover triangle counts beyond the Mantel threshold, a degree-four polynomial
+    counterexample, planar unit distances, a local Ramsey bound, harmonic sums under an LCM restriction,
+    the Erdős–Pomerance prime-matching bound, additive subbases and lacunary sequences.
+  authors:
+  - znhjsnb
+  license: Apache-2.0
+  responsible_maintainers:
+  - znhjsnb
+classification:
+  arxiv:
+  - math.CO
+  - math.CV
+  - math.MG
+  - math.NT
+  msc2020:
+  - 05C35
+  - 05D10
+  - 30C10
+  - 52A10
+  - 52C10
+  - 52C17
+  - 11B75
+  - 11A05
+  - 11N99
+sources:
+- title: On a theorem of Rademacher-Turán
+  authors:
+  - Paul Erdős
+  id: https://users.renyi.hu/~p_erdos/1962-09.pdf
+  type: paper
+  location: Main theorem, p. 123, Illinois Journal of Mathematics 6(1) (1962), 122–127
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Erdos1010.erdos_1010.variants.erdos proves the same lower bound of t * floor(n/2) triangles for
+    graphs with floor(n^2/4) + t edges when t < c*n for some c > 0.
+- title: 'Erdos Problem 1010: Triangles in Graphs Beyond Mantel Threshold'
+  id: https://www.erdosproblems.com/1010
+  type: web discussion
+  location: erdosproblems.com/1010
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the broader triangle-counting problem and records Erdős's bound for context.
+- title: On the convexity of the level curves of a polynomial
+  authors:
+  - A. W. Goodman
+  type: paper
+  id: https://doi.org/10.1090/S0002-9939-1966-0188408-3
+  location: Proc. Amer. Math. Soc. 17 (1966), 358-361, Section 3 (theorem on p. 361)
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Goodman gives a simple-root quartic with a nonconvex component of an open sublevel set. The Lean
+    theorem uses a different monic quartic with four distinct roots and proves that its closed sublevel
+    set at a positive threshold has four components, including a nonconvex one.
+- title: 'Erdős Problem #1047'
+  id: https://www.erdosproblems.com/1047
+  type: web discussion
+  relationship: background
+  author_endorsement: not-contacted
+  note: Records Grunsky's question about convexity of polynomial sublevel-set components and summarizes
+    Goodman's counterexamples.
+- title: On Sets of Distances of n Points
+  authors:
+  - Paul Erdős
+  type: paper
+  id: https://doi.org/10.1080/00029890.1946.11991674
+  location: The American Mathematical Monthly 53 (1946), p. 250, remark following Theorem 3
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: The Lean theorem proves Erdős's stated square-root improvement for the number of unit-distance
+    pairs in planar 1-separated sets.
+- title: Lösung zu Problem 664A
+  authors:
+  - Heiko Harborth
+  type: paper
+  location: Elemente der Mathematik 29 (1974), pp. 14–15
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: Harborth's exact planar maximum implies the weaker upper bound formalized in Lean.
+- title: 'Erdos Problem 1084: Unit Distances in Planar 1-Separated Point Sets'
+  id: https://www.erdosproblems.com/1084
+  type: web discussion
+  location: erdosproblems.com/1084
+  relationship: background
+  author_endorsement: not-contacted
+  note: Provides the broader open problem of sharp estimates in dimensions three and higher.
+- title: On graphs with subgraphs having large independence numbers
+  authors:
+  - Noga Alon
+  - Benny Sudakov
+  type: paper
+  id: https://doi.org/10.1002/jgt.20264
+  location: Journal of Graph Theory 56(2) (2007), Section 4, Ramsey-type consequence of Theorem 2.2
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: 'The Lean theorem proves the paper''s nonexistence result for sufficiently large n, with local
+    subset size floor(c * (log n)^3 / log log n) and both clique and independent set size at least ceil(log
+    n), for some c > 0.
+
+    '
+- title: Erdős Problem 805
+  id: https://www.erdosproblems.com/805
+  type: web discussion
+  location: erdosproblems.com/805
+  relationship: background
+  author_endorsement: not-contacted
+  note: Provides the original Erdős and Hajnal problem and context for the Alon-Sudakov bound.
+- title: Some Extremal Problems in Combinatorial Number Theory
+  authors:
+  - Paul Erdős
+  type: paper
+  id: https://users.renyi.hu/~p_erdos/1970-21.pdf
+  location: Mathematical Essays Dedicated to A. J. Macintyre (1970), p. 127, equations (19)–(20)
+  relationship: adapts
+  author_endorsement: not-contacted
+  note: The Lean theorem Erdos856.erdos_856.variants.erdos_upper gives the eventual O(log N / log log
+    N) bound for each fixed k by quantifying Erdős's prime-multiplier counting argument.
+- title: 'Erdős Problem #856'
+  id: https://www.erdosproblems.com/856
+  type: web discussion
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the open problem of determining the asymptotic order of f_k(N) and summarizes known bounds.
+- title: Matching the natural numbers up to n with distinct multiples in another interval
+  authors:
+  - Paul Erdős
+  - Carl Pomerance
+  type: paper
+  id: https://www.renyi.hu/~p_erdos/1980-13.pdf
+  location: Section 6, equation (20), Indagationes Mathematicae 42 (1980)
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: Erdos860.erdos_860.variants.erdos_pomerance_upper proves the same O(n^(3/2) / sqrt(log n)) bound
+    for matching primes up to n to distinct multiples. Lean uses open intervals, which costs at most one
+    extra unit of length.
+- title: Some of my forgotten problems in number theory
+  authors:
+  - Paul Erdős
+  type: paper
+  id: https://hrj.episciences.org/125/pdf
+  location: Section 1, Hardy-Ramanujan Journal 15 (1992)
+  relationship: background
+  author_endorsement: not-contacted
+  note: Restates the joint upper bound and discusses related bounds for prime matchings.
+- title: Erdős Problem 860
+  id: https://www.erdosproblems.com/860
+  type: web discussion
+  location: erdosproblems.com/860
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the open problem of estimating h(n) and summarizes the known bounds.
+- title: Systems of distinct representatives and minimal bases in additive number theory
+  authors:
+  - Paul Erdős
+  - Melvyn B. Nathanson
+  type: paper
+  id: https://doi.org/10.1007/BFb0062704
+  location: Theorem 2, Number Theory, Carbondale 1979 (Lecture Notes in Mathematics 751)
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: The Lean fixed-ε theorem proves the same logarithmic criterion for a minimal asymptotic subbasis
+    of order two, counting two-term representations up to order.
+- title: 'Erdős Problem #868'
+  id: https://www.erdosproblems.com/868
+  type: web discussion
+  location: erdosproblems.com/868
+  relationship: background
+  author_endorsement: not-contacted
+  note: States the broader problem about the existence of minimal asymptotic subbases of order two and
+    provides context for the fixed-ε variant.
+- title: Problems and results on diophantine approximations
+  authors:
+  - Paul Erdős
+  type: paper
+  id: https://www.numdam.org/item/CM_1964__16__52_0/
+  location: Compositio Mathematica 16 (1964), Section III, p. 59
+  relationship: independently-proves
+  author_endorsement: not-contacted
+  note: The Lean theorem independently proves the result announced by Erdős that the fractional parts
+    of alpha times a lacunary integer sequence fail to be well-distributed for almost every alpha.
+- title: 'Erdős Problem #997'
+  id: https://www.erdosproblems.com/997
+  type: web discussion
+  location: erdosproblems.com/997
+  relationship: background
+  author_endorsement: not-contacted
+  note: Records the related question on well-distribution along the primes and cites the lacunary result
+    as context.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures
+  relationship: builds-on
+  note: The alignment lists the exact target declarations for all eight variants.
+- id: https://github.com/znhjsnb/palomar-proofs/tree/62b2eeac1984d8b767ee9cb8f4094c5ae02513b5
+  relationship: builds-on
+  note: The eight proof modules are unchanged copies of the original Solution.lean files. The README maps
+    each source directory to a module.
+status:
+  scope: This project covers exactly the eight statements listed in alignment. Broader conjectures discussed
+    in source comments are outside its scope. The challenge uses placeholders for comparison. The solution
+    modules contain complete proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - gpt-6.2-astra
+    framework: OpenAI Codex CLI
+    tool_setup: The source author reports agent-assisted proof generation and repair against frozen Formal
+      Conjectures statements, followed by Lean and Comparator checks. Each source project records its
+      own workflow and references.
+    prompting_notes: The source author asked for proofs of the frozen statements using standard axioms.
+      Exact prompts and individual run costs are unavailable.
+  notes: The upstream metadata describes the proof generation. A ChatGPT assistant prepared the combined
+    submission for XLHsy from the pinned projects, assembling statements, metadata, imports and build
+    configuration. The proof text is unchanged.
+fidelity:
+  divergences: The original theorem statements are retained in separate sections. The solution module
+    publicly imports the individual proof modules. Each result has its own scope as described in its source
+    documentation.
+review:
+  status: self-assessed
+  reviewers:
+  - znhjsnb
+  notes: The source projects report self-assessment by znhjsnb, including statement alignment and checks
+    on proof methods. This applies to the original files. No independent human review of the assembled
+    bundle is claimed.
+alignment:
+  namespace: ''
+  statements:
+  - source: FormalConjectures/ErdosProblems/1010.lean::Erdos1010.erdos_1010.variants.erdos
+    lean: Erdos1010.erdos_1010.variants.erdos
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/1010.lean.
+  - source: FormalConjectures/ErdosProblems/1047.lean::Erdos1047.erdos_1047.variants.goodman_simple_roots
+    lean: Erdos1047.erdos_1047.variants.goodman_simple_roots
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/1047.lean.
+  - source: FormalConjectures/ErdosProblems/1084.lean::Erdos1084.erdos_1084.variants.upper_d2
+    lean: Erdos1084.erdos_1084.variants.upper_d2
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/1084.lean.
+  - source: FormalConjectures/ErdosProblems/805.lean::Erdos805.erdos_805.variants.alon_sudakov
+    lean: Erdos805.erdos_805.variants.alon_sudakov
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/805.lean.
+  - source: FormalConjectures/ErdosProblems/856.lean::Erdos856.erdos_856.variants.erdos_upper
+    lean: Erdos856.erdos_856.variants.erdos_upper
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/856.lean.
+  - source: FormalConjectures/ErdosProblems/860.lean::Erdos860.erdos_860.variants.erdos_pomerance_upper
+    lean: Erdos860.erdos_860.variants.erdos_pomerance_upper
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/860.lean.
+  - source: FormalConjectures/ErdosProblems/868.lean::Erdos868.erdos_868.variants.fixed_ε
+    lean: Erdos868.erdos_868.variants.fixed_ε
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/868.lean.
+  - source: FormalConjectures/ErdosProblems/997.lean::Erdos997.erdos_997.variants.lacunary
+    lean: Erdos997.erdos_997.variants.lacunary
+    module: Challenge
+    status: proved
+    note: Exact statement match to FormalConjectures/ErdosProblems/997.lean.
+acknowledgements: Lean 4, Mathlib, Thomas Bloom's Erdos Problems database (where applicable), and the
+  Google DeepMind Formal Conjectures repository.

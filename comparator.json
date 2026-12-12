@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1010.erdos_1010.variants.erdos",
+    "Erdos1047.erdos_1047.variants.goodman_simple_roots",
+    "Erdos1084.erdos_1084.variants.upper_d2",
+    "Erdos805.erdos_805.variants.alon_sudakov",
+    "Erdos856.erdos_856.variants.erdos_upper",
+    "Erdos860.erdos_860.variants.erdos_pomerance_upper",
+    "Erdos868.erdos_868.variants.fixed_ε",
+    "Erdos997.erdos_997.variants.lacunary"
+  ],
+  "definition_names": [
+    "Erdos1047.sublevelSet",
+    "Erdos1047.componentsIn",
+    "Erdos856.HasEqualLcmTuple",
+    "Erdos856.f"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
